@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mkudro — Restaurant in Kutaisi, Georgia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+
+  <nav id="navbar">
+    <div class="nav-logo">მყუდრო</div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Est. 2019 · Kutaisi, Georgia</span>
+      <h1 class="hero-title">
+        <span class="line1">მყუდრო</span>
+        <span class="line2">Mkudro</span>
+      </h1>
+      <p class="hero-sub">Authentic Georgian flavours in the heart of the ancient city</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+  </section>
+
+  <!-- CITY STRIP -->
+
+  <div class="city-strip">
+    <span>🏛 Bagrati Cathedral</span>
+    <span>·</span>
+    <span>🌿 Colchis Fountain</span>
+    <span>·</span>
+    <span>🍷 Wine Capital of Imereti</span>
+    <span>·</span>
+    <span>🏰 Gelati Monastery</span>
+    <span>·</span>
+    <span>🌄 The Pearl of Western Georgia</span>
+    <span>·</span>
+    <span>🏛 Bagrati Cathedral</span>
+    <span>·</span>
+    <span>🌿 Colchis Fountain</span>
+    <span>·</span>
+    <span>🍷 Wine Capital of Imereti</span>
+  </div>
+
+  <!-- MENU -->
+
+  <section id="menu" class="section menu-section">
+    <div class="section-header">
+      <p class="section-tag">Taste Kutaisi</p>
+      <h2 class="section-title">Our Menu</h2>
+    </div>
+
+<div class="menu-tabs">
+  <button class="tab-btn active" data-cat="starters">Starters</button>
+  <button class="tab-btn" data-cat="mains">Mains</button>
+  <button class="tab-btn" data-cat="drinks">Drinks</button>
+  <button class="tab-btn" data-cat="desserts">Desserts</button>
+</div>
+
+<div class="menu-grid" id="menuGrid"></div>
+
+  </section>
+
+  <!-- GALLERY -->
+
+  <section id="gallery" class="section gallery-section">
+    <div class="section-header">
+      <p class="section-tag">Visual Stories</p>
+      <h2 class="section-title">Gallery</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-large" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80')">
+        <span class="gallery-label">Our Space</span>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80')">
+        <span class="gallery-label">Khinkali</span>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80')">
+        <span class="gallery-label">Fine Dining</span>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80')">
+        <span class="gallery-label">Wine & Spirits</span>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600&q=80')">
+        <span class="gallery-label">Georgian Breads</span>
+      </div>
+      <div class="gallery-item gi-large" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80')">
+        <span class="gallery-label">Grilled Flavours</span>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose">✕</button>
+      <img id="lbImg" src="" alt="Gallery" />
+    </div>
+  </section>
+
+  <!-- ABOUT / KUTAISI -->
+
+  <section id="about" class="section about-section">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Inside Mkudro" />
+      <div class="about-badge">
+        <span class="badge-num">5★</span>
+        <span class="badge-txt">Rated in Kutaisi</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-tag">Our Story</p>
+      <h2 class="section-title">Born in the Heart of Kutaisi</h2>
+      <p>Kutaisi — one of the oldest living cities on Earth, once the capital of the ancient Colchis Kingdom and home to the legendary Golden Fleece — inspires everything we do. Our food is a love letter to this city.</p>
+      <p>At <strong>Mkudro</strong>, we bring traditional Imeretian recipes to your table: hand-folded khinkali, oven-baked khachapuri, slow-cooked chakhokhbili, and locally pressed wines that taste like the Rioni River valley.</p>
+      <div class="about-stats">
+        <div class="stat"><span class="stat-n">40+</span><span class="stat-l">Dishes</span></div>
+        <div class="stat"><span class="stat-n">6</span><span class="stat-l">Local Wines</span></div>
+        <div class="stat"><span class="stat-n">5yr </span><span class="stat-l"> Serving Kutaisi</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact" class="section contact-section">
+    <div class="section-header">
+      <p class="section-tag">Find Us</p>
+      <h2 class="section-title">Contact & Location</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-wrap">
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <input type="text" id="fname" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="femail" placeholder="Email Address" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" id="fphone" placeholder="Phone (optional)" />
+          </div>
+          <div class="form-group">
+            <textarea id="fmsg" placeholder="Message or Reservation Request" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-w">Send Message</button>
+          <p class="form-success" id="formSuccess">✅ Message sent! We'll be in touch soon.</p>
+        </form>
+        <div class="contact-info">
+          <div class="info-item">📍 9 Rustaveli Street, Kutaisi, Georgia</div>
+          <div class="info-item">📞 +995 431 22 33 44</div>
+          <div class="info-item">🕐 Mon–Sun: 11:00 – 23:00</div>
+          <div class="info-item">✉️ hello@mkudro.ge</div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          title="Mkudro Location"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11921.822!2d42.6978!3d42.2679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x405c8b5f4b4a5555%3A0x5a7e36c3c1234abc!2sKutaisi%2C%20Georgia!5e0!3m2!1sen!2sus!4v1680000000000"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">მყუდრო · Mkudro</div>
+      <p class="footer-tagline">Georgian Soul. Kutaisi Heart.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Mkudro Restaurant, Kutaisi, Georgia</p>
+      <p class="portfolio-credit">Designed & built by <strong>Mate Gaprindashvili</strong> — Kutaisi, Georgia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
